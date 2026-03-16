@@ -6,17 +6,20 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-4xl font-bold text-[#0A2540] mb-6">About Aadiw Unitech</h2>
+            <h2 className="text-4xl font-bold text-[#0A2540] mb-6">Aadiw Unitech</h2>
             <p className="text-[#111827] text-lg mb-6">
-              Aadiw Unitech is committed to delivering reliable manufacturing solutions for dairy and water treatment industries. Our machines meet strict industrial standards and ensure durability, efficiency, and long-term performance.
+             Welcome to Aadiw Unitech. We are committed to delivering reliable and high-quality manufacturing solutions for the dairy and water treatment industries. Our goal is to build durable, efficient machines that meet strict industrial standards and provide long-term value to our clients.
             </p>
             <p className="text-[#111827]">
-              With years of experience in the field, we specialize in creating equipment that stands the test of time and provides exceptional value to our clients.
+             With years of experience and dedication to innovation, we strive to ensure quality, performance, and customer satisfaction in everything we do. <br />
+             Warm regards, <br />
+             Mr. Pradeep K. <br />
+             Founder, Aadiw Unitech
             </p>
           </div>
           <div className="flex justify-center">
-            <div className="w-full max-w-lg h-96 bg-gray-300 rounded-lg flex items-center justify-center text-gray-500">
-              Factory or engineering team image (Placeholder)
+            <div className="">
+              <img src="src/assets/owner.png" alt="" />
             </div>
           </div>
         </div>
